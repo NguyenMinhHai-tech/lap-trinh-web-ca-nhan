@@ -50,7 +50,8 @@
     <div class="card">
         <h2>Các dự án đã làm</h2>
         <ul>
-            <li><strong>Website PetCare (Lập trình Web):</strong> Xây dựng giao diện và chức năng cơ bản cho website chăm sóc thú cưng bằng HTML, CSS, JavaScript.</li>
+            <li><strong>Quản lý thư viện (Lập trình Web):</strong> Xây dựng hệ thống quản lý sách, độc giả và mượn trả trên nền tảng web.</li>
+            <li><strong>Website PetCare (Thiết kế Web):</strong> Thiết kế giao diện và chức năng cơ bản cho website chăm sóc thú cưng bằng HTML, CSS, JavaScript.</li>
             <li><strong>Quản lý cửa hàng bán đồ chay (Cơ sở dữ liệu):</strong> Thiết kế mô hình quan hệ, chuẩn hóa dữ liệu và truy vấn trên MySQL / Access.</li>
             <li><strong>Hệ thống quản lý giao hàng (C++):</strong> Ứng dụng console áp dụng cấu trúc dữ liệu và giải thuật để quản lý và tối ưu đường đi.</li>
             <li><strong>Thiết bị hỗ trợ người khiếm thính (Arduino):</strong> Hệ thống cảnh báo trực quan bằng âm thanh/ánh sáng lập trình trên nền tảng C++/Arduino.</li>
