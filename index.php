@@ -1,0 +1,1 @@
+<?php echo "Xin chào Nguyễn Minh Hải (MSV: 225001989)!"; ?>
